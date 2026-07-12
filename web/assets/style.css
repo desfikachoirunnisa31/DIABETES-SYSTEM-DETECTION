@@ -1,0 +1,50 @@
+* { box-sizing: border-box; }
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+    color: #1f2937;
+}
+.container { max-width: 780px; margin: 0 auto; padding: 24px; }
+header h1 { margin-bottom: 4px; font-size: 1.6rem; }
+header p { color: #4b5563; font-size: 0.9rem; }
+nav { margin: 12px 0 24px; }
+nav a { color: #2563eb; text-decoration: none; margin-right: 12px; font-weight: 600; }
+nav a:hover { text-decoration: underline; }
+
+.card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 24px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+.card label { display: block; margin: 14px 0 6px; font-weight: 600; }
+.card input[type=text], .card input[type=file] {
+    width: 100%; padding: 10px; border: 1px solid #d1d5db; border-radius: 6px;
+}
+.card button {
+    margin-top: 20px; padding: 12px 20px; background: #0369a1; color: #fff;
+    border: none; border-radius: 8px; font-size: 1rem; cursor: pointer;
+}
+.card button:hover { background: #075985; }
+
+.result-card { display: flex; gap: 20px; align-items: flex-start; }
+.preview { width: 160px; height: 160px; object-fit: cover; border-radius: 8px; border: 1px solid #e5e7eb; }
+.thumb { width: 60px; height: 60px; object-fit: cover; border-radius: 6px; }
+
+.badge { padding: 4px 10px; border-radius: 20px; font-weight: 700; font-size: 0.85rem; }
+.badge-danger { background: #fee2e2; color: #075985; }
+.badge-success { background: #dcfce7; color: #15803d; }
+
+.warning { color: #075985; font-weight: 600; }
+.ok { color: #15803d; font-weight: 600; }
+.error { color: #075985; font-weight: 600; }
+.hint { color: #6b7280; font-size: 0.85rem; }
+
+.history-table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; }
+.history-table th, .history-table td {
+    padding: 10px 12px; text-align: left; border-bottom: 1px solid #e5e7eb; font-size: 0.9rem;
+}
+.history-table th { background: #f9fafb; }
+
+footer { margin-top: 30px; font-size: 0.8rem; color: #6b7280; text-align: center; }

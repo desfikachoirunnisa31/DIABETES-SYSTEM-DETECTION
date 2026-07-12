@@ -1,0 +1,13 @@
+# Model & dataset (latih ulang dari train_model.py)
+model/*.h5
+model/*.save
+model/dataset/
+model/selected_features.json
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
